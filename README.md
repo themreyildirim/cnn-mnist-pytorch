@@ -23,17 +23,11 @@ Görüntüler 28x28 boyutunda ve grayscale formatındadır. Piksel değerleri ö
 
 
 \- Veri yükleme
-
 \- Transform işlemleri
-
 \- CNN model mimarisi
-
 \- Eğitim döngüsü
-
 \- Loss ve accuracy grafikleri
-
 \- Confusion matrix
-
 \- Tekil görüntü tahmini
 
 
