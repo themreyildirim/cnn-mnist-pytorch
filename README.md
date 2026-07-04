@@ -43,6 +43,6 @@ Görüntüler 28x28 boyutunda ve grayscale formatındadır. Piksel değerleri ö
 
 
 ```bash
-
 pip install torch torchvision matplotlib scikit-learn seaborn pillow
+```
 
